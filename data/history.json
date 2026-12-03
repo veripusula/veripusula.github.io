@@ -2385,7 +2385,7 @@
   }
  ],
  "forward": {
-  "generated_at": "2026-12-02T17:44:39Z",
+  "generated_at": "2026-12-03T04:32:21Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
@@ -2394,9 +2394,9 @@
    "hit_rate": 59.6
   },
   "last30": {
-   "n": 70,
-   "hits": 49,
-   "hit_rate": 70.0
+   "n": 67,
+   "hits": 47,
+   "hit_rate": 70.1
   },
   "by_market": {
    "1X2": {
@@ -2424,7 +2424,7 @@
    "hit_rate": 63.7,
    "n": 223
   },
-  "logged_total": 1747,
+  "logged_total": 1758,
   "exploratory": {
    "season": {
     "n": 1017,
@@ -2432,9 +2432,9 @@
     "hit_rate": 59.7
    },
    "last30": {
-    "n": 105,
-    "hits": 68,
-    "hit_rate": 64.8
+    "n": 99,
+    "hits": 64,
+    "hit_rate": 64.6
    }
   }
  }
