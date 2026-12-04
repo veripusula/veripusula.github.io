@@ -2385,24 +2385,24 @@
   }
  ],
  "forward": {
-  "generated_at": "2026-12-03T16:59:21Z",
+  "generated_at": "2026-12-04T22:17:18Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
-   "n": 733,
+   "n": 734,
    "hits": 439,
-   "hit_rate": 59.9
+   "hit_rate": 59.8
   },
   "last30": {
-   "n": 77,
+   "n": 78,
    "hits": 55,
-   "hit_rate": 71.4
+   "hit_rate": 70.5
   },
   "by_market": {
    "1X2": {
-    "n": 227,
+    "n": 228,
     "hits": 146,
-    "hit_rate": 64.3,
+    "hit_rate": 64.0,
     "label": "Maç Sonucu"
    },
    "UST_ALT_2_5": {
@@ -2421,8 +2421,8 @@
   "best_market": {
    "market": "1X2",
    "label": "Maç Sonucu",
-   "hit_rate": 64.3,
-   "n": 227
+   "hit_rate": 64.0,
+   "n": 228
   },
   "logged_total": 1758,
   "exploratory": {
@@ -2432,9 +2432,9 @@
     "hit_rate": 59.7
    },
    "last30": {
-    "n": 99,
-    "hits": 64,
-    "hit_rate": 64.6
+    "n": 85,
+    "hits": 53,
+    "hit_rate": 62.4
    }
   }
  }
