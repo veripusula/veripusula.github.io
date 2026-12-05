@@ -2385,7 +2385,7 @@
   }
  ],
  "forward": {
-  "generated_at": "2026-12-05T13:58:04Z",
+  "generated_at": "2026-12-05T22:07:06Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
@@ -2432,9 +2432,9 @@
     "hit_rate": 59.7
    },
    "last30": {
-    "n": 81,
-    "hits": 50,
-    "hit_rate": 61.7
+    "n": 80,
+    "hits": 49,
+    "hit_rate": 61.2
    }
   }
  }
