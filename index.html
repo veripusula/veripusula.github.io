@@ -3,11 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>MaçAnaliz — Veriye Dayalı Futbol Analizi</title>
+<meta name="description" content="Veriye dayalı futbol maç analizi ve istatistik: form, gol beklentisi (xG), son karşılaşmalar ve şeffaf doğruluk karnesi.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MaçAnaliz">
+<meta property="og:title" content="MaçAnaliz — Veriye Dayalı Futbol Analizi">
+<meta property="og:description" content="Form, gol beklentisi (xG), son karşılaşmalar ve şeffaf doğruluk karnesi. Android için ücretsiz.">
+<meta property="og:image" content="https://veripusula.github.io/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:url" content="https://veripusula.github.io/">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --green:#1B5E20; --green-dark:#114016; --amber:#FFC107; }
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; color:#222; line-height:1.6; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; color:#222; background:#fff; line-height:1.6; }
   header { background:var(--green); color:#fff; padding:48px 20px; text-align:center; }
   header h1 { font-size:2rem; margin-bottom:8px; }
   header p { color:#dcedc8; }
@@ -21,12 +32,21 @@
   footer { background:#f4f7f2; padding:24px 20px; text-align:center; font-size:.9rem; color:#555; }
   footer a { color:var(--green); }
   nav a { color:#fff; text-decoration:underline; margin:0 10px; }
+  .play { display:inline-block; background:#fff; color:var(--green-dark); font-weight:700;
+          border-radius:10px; padding:12px 22px; margin-top:18px; text-decoration:none;
+          box-shadow:0 2px 6px rgba(0,0,0,.18); }
+  .play:hover { background:#f1f8e9; }
+  .cta { text-align:center; margin:30px 0 8px; }
+  .cta .play { background:var(--green); color:#fff; }
+  .cta .play:hover { background:var(--green-dark); }
 </style>
 </head>
 <body>
 <header>
   <h1>⚽ MaçAnaliz</h1>
   <p>Veriye dayalı futbol maç analizi ve istatistik</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.veripusula.kupononeri&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb">▶ Google Play'den ücretsiz indir</a>
+  <br>
   <span class="badge">18+ • Bilgi amaçlıdır, sonuç garantisi vermez</span>
   <p style="margin-top:16px">
     <nav>
@@ -37,8 +57,8 @@
 </header>
 <main>
   <h2>Uygulama Hakkında</h2>
-  <p>MaçAnaliz; geçmiş ve güncel futbol istatistiklerini Poisson tabanlı bir
-  istatistik modeliyle işleyen bir <strong>spor analizi uygulamasıdır</strong>.
+  <p>MaçAnaliz; geçmiş ve güncel futbol istatistiklerini istatistiksel bir
+  modelle işleyen bir <strong>spor analizi uygulamasıdır</strong>.
   Her maç için form, gol beklentisi (xG), son karşılaşmalar ve eksik oyuncu
   bilgisi tek ekranda toplanır; modelin geçmiş doğruluk ölçümleri uygulama
   içinde şeffaf biçimde yayımlanır.</p>
@@ -57,12 +77,44 @@
     <li>Akıllı Seçki: birden çok maçı tek listede karşılaştırmalı inceleme</li>
     <li>Şeffaf model karnesi: geçmiş doğruluk ölçümleri açıkça yayımlanır</li>
   </ul>
+
+  <h2>Haftalık Videolar — YouTube</h2>
+  <p>Her hafta, geçen haftanın en zorlu 10 maç analizini kısa bir video olarak
+  <strong>YouTube</strong> kanalımızda yayımlıyoruz. Videolar, YouTube API Hizmetleri
+  aracılığıyla yalnızca kendi kanalımıza yüklenir; YouTube içeriklerimizi izleyerek
+  <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartlarını</a> kabul etmiş
+  olursunuz. Ayrıntılar: <a href="gizlilik.html#youtube">Gizlilik Politikası — YouTube
+  API Hizmetleri</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik
+  Politikası</a>.</p>
+
+  <div class="cta">
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.veripusula.kupononeri&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb">▶ Google Play'den ücretsiz indir</a>
+  </div>
 </main>
 <footer>
   <p><a href="gizlilik.html">Gizlilik Politikası</a> •
      <a href="kullanim-sartlari.html">Kullanım Şartları</a> •
-     <a href="veri-silme.html">Veri Silme</a></p>
+     <a href="veri-silme.html">Veri Silme</a> •
+     <a href="gizlilik.html#youtube">YouTube API Hizmetleri</a></p>
   <p>İletişim: <strong>veripusula@gmail.com</strong></p>
 </footer>
+<script>
+/* 09.11.2026: sayfaya gelinen kanal etiketi (?utm_source=instagram gibi) Play
+   bağlantısına "referrer" olarak taşınır. Play Console > Kullanıcı edinme >
+   Takip edilen kanallar raporunda hangi kanalın kurulum getirdiği görünür.
+   Etiketsiz ziyaret = utm_source=site. */
+(function () {
+  var base = 'https://play.google.com/store/apps/details?id=com.veripusula.kupononeri';
+  var q = new URLSearchParams(window.location.search);
+  function clean(v) { return (v || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40); }
+  var src = clean(q.get('utm_source')) || 'site';
+  var med = clean(q.get('utm_medium')) || (src === 'site' ? 'web' : 'baglanti');
+  var camp = clean(q.get('utm_campaign'));
+  var ref = 'utm_source=' + src + '&utm_medium=' + med + (camp ? '&utm_campaign=' + camp : '');
+  var url = base + '&referrer=' + encodeURIComponent(ref);
+  var links = document.querySelectorAll('a.play');
+  for (var i = 0; i < links.length; i++) { links[i].href = url; }
+})();
+</script>
 </body>
 </html>
