@@ -2385,7 +2385,7 @@
   }
  ],
  "forward": {
-  "generated_at": "2026-12-18T19:24:24Z",
+  "generated_at": "2026-12-19T01:29:52Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
@@ -2424,7 +2424,7 @@
    "hit_rate": 63.2,
    "n": 277
   },
-  "logged_total": 1939,
+  "logged_total": 2021,
   "exploratory": {
    "season": {
     "n": 1090,
