@@ -2385,30 +2385,30 @@
   }
  ],
  "forward": {
-  "generated_at": "2026-12-21T12:32:04Z",
+  "generated_at": "2026-12-22T12:22:11Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
-   "n": 838,
-   "hits": 505,
-   "hit_rate": 60.3
+   "n": 883,
+   "hits": 538,
+   "hit_rate": 60.9
   },
   "last30": {
-   "n": 115,
-   "hits": 74,
-   "hit_rate": 64.3
+   "n": 160,
+   "hits": 107,
+   "hit_rate": 66.9
   },
   "by_market": {
    "1X2": {
-    "n": 277,
-    "hits": 175,
-    "hit_rate": 63.2,
+    "n": 299,
+    "hits": 192,
+    "hit_rate": 64.2,
     "label": "Maç Sonucu"
    },
    "UST_ALT_2_5": {
-    "n": 402,
-    "hits": 240,
-    "hit_rate": 59.7,
+    "n": 425,
+    "hits": 256,
+    "hit_rate": 60.2,
     "label": "Toplam Gol 2.5"
    },
    "KG_VAR_YOK": {
@@ -2421,20 +2421,20 @@
   "best_market": {
    "market": "1X2",
    "label": "Maç Sonucu",
-   "hit_rate": 63.2,
-   "n": 277
+   "hit_rate": 64.2,
+   "n": 299
   },
   "logged_total": 2021,
   "exploratory": {
    "season": {
-    "n": 1090,
-    "hits": 654,
-    "hit_rate": 60.0
+    "n": 1127,
+    "hits": 680,
+    "hit_rate": 60.3
    },
    "last30": {
-    "n": 73,
-    "hits": 47,
-    "hit_rate": 64.4
+    "n": 110,
+    "hits": 73,
+    "hit_rate": 66.4
    }
   }
  }
