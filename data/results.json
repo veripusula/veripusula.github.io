@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:57:36Z",
+ "generated_at": "2026-12-24T20:25:23Z",
  "days": 30,
  "results": {
   "af_919821951": {
@@ -8425,6 +8425,78 @@
    "confidence": 0.639,
    "model_prob": 0.589,
    "market_prob": 0.648
+  },
+  "af_935455926": {
+   "has_details": false,
+   "home_team": "Sp Braga",
+   "away_team": "Academico Viseu",
+   "kickoff": "2026-12-22T18:45:00+00:00",
+   "competition": "Primeira Liga",
+   "league_tier": "exploratory",
+   "home": 3,
+   "away": 2,
+   "status": "FT",
+   "market_type": "1X2",
+   "selection": "1",
+   "odds": 1.34,
+   "hit": true,
+   "confidence": 0.625,
+   "model_prob": 0.491,
+   "market_prob": 0.648
+  },
+  "af_925661428": {
+   "has_details": false,
+   "home_team": "Mansfield",
+   "away_team": "Leyton Orient",
+   "kickoff": "2026-12-22T19:45:00+00:00",
+   "competition": "İngiltere League One",
+   "league_tier": "extended",
+   "home": 1,
+   "away": 1,
+   "status": "FT",
+   "market_type": "UST_ALT_2_5",
+   "selection": "UST",
+   "odds": 1.5,
+   "hit": false,
+   "confidence": 0.56,
+   "model_prob": 0.453,
+   "market_prob": 0.579
+  },
+  "af_985348373": {
+   "has_details": false,
+   "home_team": "Sp Lisbon",
+   "away_team": "Estoril",
+   "kickoff": "2026-12-22T20:45:00+00:00",
+   "competition": "Primeira Liga",
+   "league_tier": "exploratory",
+   "home": 3,
+   "away": 1,
+   "status": "FT",
+   "market_type": "1X2",
+   "selection": "1",
+   "odds": 1.09,
+   "hit": true,
+   "confidence": 0.794,
+   "model_prob": 0.779,
+   "market_prob": 0.797
+  },
+  "af_976971341": {
+   "has_details": false,
+   "home_team": "Olympiakos",
+   "away_team": "AEK",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "competition": "Yunanistan Super League",
+   "league_tier": "extended",
+   "home": 1,
+   "away": 1,
+   "status": "FT",
+   "market_type": "1X2",
+   "selection": "1",
+   "odds": 1.74,
+   "hit": false,
+   "confidence": 0.502,
+   "model_prob": 0.512,
+   "market_prob": 0.5
   }
  }
 }
