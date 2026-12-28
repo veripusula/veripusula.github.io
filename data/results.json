@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:21:02Z",
+ "generated_at": "2026-12-28T02:17:43Z",
  "days": 30,
  "results": {
   "af_919821951": {
@@ -5779,6 +5779,24 @@
    "confidence": 0.608,
    "model_prob": 0.499,
    "market_prob": 0.627
+  },
+  "af_950515160": {
+   "has_details": false,
+   "home_team": "Crewe",
+   "away_team": "Salford",
+   "kickoff": "2026-12-17T20:00:00+00:00",
+   "competition": "İngiltere League One",
+   "league_tier": "extended",
+   "home": null,
+   "away": null,
+   "status": "PST",
+   "market_type": "UST_ALT_2_5",
+   "selection": "UST",
+   "odds": 1.56,
+   "hit": null,
+   "confidence": 0.553,
+   "model_prob": 0.524,
+   "market_prob": 0.558
   },
   "af_962777279": {
    "has_details": false,
