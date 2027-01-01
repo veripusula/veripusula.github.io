@@ -2385,7 +2385,7 @@
   }
  ],
  "forward": {
-  "generated_at": "2027-01-01T13:22:02Z",
+  "generated_at": "2027-01-01T21:32:08Z",
   "season_label": "2026-27",
   "since": "2026-08-15",
   "season": {
@@ -2394,9 +2394,9 @@
    "hit_rate": 60.6
   },
   "last30": {
-   "n": 180,
-   "hits": 116,
-   "hit_rate": 64.4
+   "n": 170,
+   "hits": 108,
+   "hit_rate": 63.5
   },
   "by_market": {
    "1X2": {
